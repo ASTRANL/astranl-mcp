@@ -1,10 +1,10 @@
 {
  "key_id": "astranl-lock-2",
  "pubkey": "https://astranl.com/api/astralock/pubkey",
- "root_hash": "6eee55581f85296e3de922bf87af4743ceb62a281907f31f864e3cccb18d8130",
- "signature": "1375bbbab4eab8eb9707253f84cec21a56f3c515d2556fb9914ee5baf2bb7d38072727a371983b56d43291eee2ee1396c69c74ae1629c4e9e758f96e2bc24a0e",
+ "root_hash": "c6d22fb38f62e08ead74c5ffb9fe2fa4e0755ae5dfe55699d9eecd1e06e9f797",
+ "signature": "87643ddcb668242ab53a55ef0f3626c8b78168fbcb8cb9d6625d7d3d147625f4b4daf4640aeafc7e3231c1a1582a37be422c241905742231d2619f430f351103",
  "source": "https://astranl.com/api/astralock/sth",
- "timestamp": "2026-12-20T03:04:38.437152+00:00",
- "tree_size": 143234,
- "witnessed_at": "2026-12-20T03:04:40.736192+00:00"
+ "timestamp": "2026-12-20T04:01:04.667711+00:00",
+ "tree_size": 143290,
+ "witnessed_at": "2026-12-20T04:01:06.740390+00:00"
 }
