@@ -1,5 +1,7 @@
 # AstraNL
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-astranl-astranl-mcp-87cb9c74/badge.svg)](https://www.tensorblock.co/mcp/servers/github-astranl-astranl-mcp-87cb9c74)
+
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.astranl%2Fmcp%20v1.37.73-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=com.astranl/mcp&version=latest) [![GitHub stars](https://img.shields.io/github/stars/ASTRANL/astranl-mcp?style=flat)](https://github.com/ASTRANL/astranl-mcp/stargazers) [![No API key](https://img.shields.io/badge/API%20key-not%20needed%20to%20connect-brightgreen)](#30-second-quickstart)
 
 ![AstraNL live demo — real response](assets/demo.svg)
